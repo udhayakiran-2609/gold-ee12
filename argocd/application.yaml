@@ -1,0 +1,6 @@
+metadata:
+  name: gold-ee12
+
+spec:
+  destination:
+    namespace: 

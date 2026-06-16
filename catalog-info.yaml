@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: gold-ee12
+  description: gold-ee12
+  annotations:
+    github.com/project-slug: udhayakiran-2609/gold-ee12
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/kubernetes-id: gold-ee12
+spec:
+  type: website
+  lifecycle: experimental
+  owner: group:default/gold-ee12
